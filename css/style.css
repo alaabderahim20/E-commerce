@@ -1,0 +1,169 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css?family=Open+Sans:400,600,700");
+
+/* Global Styles */
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f1f2f7;
+}
+
+a:hover, a:focus {
+  text-decoration: none;
+  color: #000;
+}
+
+/* Sidebar Styles */
+aside.left-panel {
+  background: #fff;
+  height: 100vh;
+  width: 280px;
+  box-shadow: 1px 0 20px rgba(0, 0, 0, 0.08);
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar .navbar-nav li {
+  padding: 0 15px;
+}
+
+.navbar .navbar-nav li a {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  color: #455a64;
+}
+
+.navbar .navbar-nav li a img {
+  margin-right: 10px;
+}
+
+.navbar .navbar-nav li.active a {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+/* Right Panel */
+.right-panel {
+  background: #f1f2f7;
+  margin-left: 280px;
+}
+
+/* Header */
+header.header {
+  background: #fff;
+  border-bottom: 1px solid #e8e9ed;
+  padding: 0 30px;
+  height: 60px;
+  position: fixed;
+  left: 280px;
+  right: 0;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand img {
+  max-width: 145px;
+}
+
+/* Content */
+.content {
+  padding: 1.875em;
+  margin-top: 60px;
+  width: 100%;
+  background-color: rgba(226, 228, 228, 0.859);
+}
+
+/* Cards */
+.card {
+  margin-bottom: 1.875em;
+  border-radius: 5px;
+  border: 0;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+
+.card-body {
+  padding: 1.25rem;
+}
+
+/* Stat Widgets */
+.stat-widget-five {
+  min-height: 60px;
+}
+
+.stat-widget-five .stat-icon {
+  font-size: 50px;
+  line-height: 50px;
+  position: absolute;
+  left: 30px;
+  top: 20px;
+}
+
+.stat-widget-five .stat-content {
+  margin-left: 100px;
+}
+
+.stat-widget-five .stat-text {
+  color: #455a64;
+  font-size: 20px;
+}
+
+.stat-widget-five .stat-heading {
+  color: #99abb4;
+  font-size: 14px;
+}
+
+/* Progress Bars */
+.progress {
+  height: 5px;
+  margin-bottom: 1rem;
+}
+
+.progress-bar {
+  background-color: #3498db;
+}
+
+/* Chart Containers */
+.traffic-chart, 
+#donutchart_users, 
+#donutchart_paiement, 
+#columnchart_material, 
+#barchart_formations {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .right-panel {
+    margin-left: 0;
+  }
+  
+  aside.left-panel {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+  
+  aside.left-panel.show {
+    transform: translateX(0);
+  }
+  
+  header.header {
+    left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 1em;
+  }
+  
+  .card {
+    margin-bottom: 1em;
+  }
+}

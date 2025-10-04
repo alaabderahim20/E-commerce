@@ -1,0 +1,172 @@
+/* Left Panel Styles */
+#left-panel {
+    background: linear-gradient(135deg, #82aedb 0%, #80b2e4 100%);
+    width: 245px;
+    position: fixed;
+    height: 100%;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    overflow-y: auto; /* Ajout pour le scroll si le contenu dépasse */
+}
+
+#left-panel .navbar {
+    padding: 10px;
+    border: none;
+}
+
+#left-panel .navbar-default {
+    background-color: transparent;
+    border-color: transparent;
+}
+
+#left-panel .main-menu {
+    margin-top: 30px;
+}
+
+#left-panel .navbar-nav {
+    width: 100%;
+}
+
+#left-panel .nav > li {
+    border-left: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+#left-panel .nav > li:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-left: 3px solid #3498db;
+}
+
+#left-panel .nav > li.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-left: 3px solid #3498db;
+}
+
+#left-panel .nav > li > a {
+    color: #ecf0f1;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+#left-panel .nav > li > a:hover {
+    color: #fff;
+}
+
+#left-panel .nav > li > a img {
+    margin-right: 20px;
+    width: 20px; /* Ajout pour une taille cohérente */
+    height: 20px; /* Ajout pour une taille cohérente */
+}
+
+/* Submenu Styles */
+#left-panel .dropdown-menu {
+    background-color: #549bfe;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+#left-panel .dropdown-menu > li > a {
+    color: #ecf0f1;
+    padding: 10px 15px 10px 45px; /* Ajustement du padding */
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+/* Right Panel Styles */
+#right-panel {
+    margin-left: 250px;
+    transition: all 0.3s ease;
+    padding: 15px;
+    width: calc(100% - 250px); /* Ajout pour une meilleure gestion de l'espace */
+}
+
+/* Header Styles */
+#header {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 4px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#header .navbar-brand img {
+    height: 40px;
+    max-width: 100%; /* Pour une image responsive */
+}
+
+#header .menutoggle {
+    color: #333;
+    font-size: 24px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+/* Media Queries pour le responsive */
+@media (max-width: 992px) {
+    #left-panel {
+        transform: translateX(-100%);
+        width: 220px;
+    }
+    
+    #left-panel.active {
+        transform: translateX(0);
+    }
+    
+    #right-panel {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    #header {
+        padding: 10px 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    #left-panel .nav > li > a {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    #left-panel .nav > li > a img {
+        margin-right: 15px;
+        width: 18px;
+        height: 18px;
+    }
+    
+    #header .navbar-brand img {
+        height: 35px;
+    }
+    
+    #header .menutoggle {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    #left-panel {
+        width: 200px;
+    }
+    
+    #left-panel .nav > li > a {
+        padding: 10px 12px;
+    }
+    
+    #header {
+        padding: 8px 10px;
+    }
+    
+    #header .navbar-brand img {
+        height: 30px;
+    }
+}

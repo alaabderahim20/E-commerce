@@ -1,0 +1,126 @@
+/* Police par défaut */
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Titre principal */
+h4.box-title {
+     font-size: 24px;
+    color: #005f99;
+    font-weight: 600;
+}
+
+/* Carte principale */
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+
+
+/* Bouton "Filtrer" */
+form button[type="submit"] {
+    background-color: #00aaff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    transition: all 0.3s;
+}
+form button[type="submit"]:hover {
+    background-color: #0088cc;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 170, 255, 0.3);
+}
+
+/* Champ de recherche */
+form input[type="search"] {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    transition: all 0.3s;
+}
+form input[type="search"]:focus {
+    border-color: #00aaff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 170, 255, 0.25);
+}
+
+/* Table */
+.table {
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    width: 100%;
+}
+.table th {
+   background-color: #00aaff;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px 8px 0 0;
+}
+.table td {
+    background-color: #ffffff;
+    border: none;
+    border-bottom: 1px solid #eee;
+    padding: 14px;
+    vertical-align: middle;
+    text-align: center;
+}
+.table tr:hover td {
+    background-color: #f0f8ff;
+    transition: background 0.2s;
+}
+
+/* Style spécifique pour les colonnes */
+.table td:nth-child(2) { /* Nom et Prénom */
+    font-weight: 500;
+    color: #005f99;
+}
+.table td:nth-child(3) { /* Email */
+    color: #555;
+    word-break: break-word;
+}
+.table td:nth-child(4) { /* Téléphone */
+    font-family: monospace;
+    color: #333;
+}
+.table td:nth-child(5) { /* Entreprise */
+    font-style: italic;
+    color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-body {
+        flex-direction: column;
+    }
+    form.d-flex {
+        flex-direction: column;
+        width: 100%;
+    }
+    form input[type="search"] {
+        width: 100% !important;
+        margin-bottom: 10px;
+    }
+    .table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+/* Effets de transition améliorés */
+.table th, .table td {
+    transition: all 0.3s ease;
+}
+
+/* Style cohérent avec les autres pages */
+.table thead tr:first-child th:first-child {
+    border-top-left-radius: 10px;
+}
+.table thead tr:first-child th:last-child {
+    border-top-right-radius: 10px;
+}

@@ -1,0 +1,15 @@
+2025-05-08 08:38:41 - Callback reçu
+Payment ID: Aucun
+Aucun ID de paiement détecté
+2025-05-08 08:39:26 - Callback reçu
+Payment ID: 123123123123
+Réponse API: {"errors":[{"code":"NOT_FOUND","target":"common","message":"Paiement non trouvé","source":{},"extra":1}]}
+2025-05-08 08:40:14 - Callback reçu
+Payment ID: 681b817883a36f0786e886a6
+Réponse API: {"payment":{"transactions":[{"type":"ePayment","method":"bank_card","status":"success","token":"TND","amount":127033,"ext_payment_ref":"993a4b6d-b6bb-4a52-87b8-326aa293d159","from":"smt","amountAfterFee":125000,"details":"Request processed successfully","extSenderInfo":{"pan":"544021**1110","expiration":"202612","regionType":"national","email":""},"feeRate":1.6,"totalFee":2033,"id":"681b818883a36f0786e887ad"}],"failedTransactions":0,"successfulTransactions":1,"acceptedPaymentMethods":["wallet","bank_card","e-DINAR"],"amount":125000,"token":"TND","orderId":"waialys_681b8177a83cc","type":"immediate","status":"completed","convertedAmount":125000,"exchangeRate":1,"paymentDetails":{"phoneNumber":"00000000","email":"client@waialys.tn","name":"ben SALAH Waialys"},"webhook":"http://localhost/WaialysFormation/paiement/konnect_callback.php?payment_ref=681b817883a36f0786e886a6","createdAt":"2025-05-07T15:51:20.211Z","updatedAt":"2025-05-07T15:51:50.109Z","id":"681b817883a36f0786e886a6"}}
+2025-05-08 09:59:08 - Callback reçu
+Payment ID: 123123123123
+Réponse API: {"errors":[{"code":"NOT_FOUND","target":"common","message":"Paiement non trouvé","source":{},"extra":1}]}
+2025-05-08 09:59:40 - Callback reçu
+Payment ID: 123123123123
+Réponse API: {"errors":[{"code":"NOT_FOUND","target":"common","message":"Paiement non trouvé","source":{},"extra":1}]}

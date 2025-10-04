@@ -1,0 +1,270 @@
+/* Police par défaut */
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Cartes statistiques */
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.stat-widget-five {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    min-height: 120px;
+}
+
+.stat-icon {
+    margin-right: 15px;
+    font-size: 24px;
+    color: white;
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-content {
+    flex: 1;
+    overflow: hidden;
+}
+
+.stat-text {
+    font-size: 24px;
+    font-weight: 600;
+    color: #005f99;
+    line-height: 1.2;
+}
+
+.stat-heading {
+    font-size: 16px;
+    color: #666;
+    margin-top: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Section Traffic */
+.box-title {
+    font-size: 24px;
+    color: #005f99;
+    font-weight: 600;
+    padding: 20px;
+    margin-bottom: 0;
+}
+
+.progress-box {
+    margin-bottom: 25px;
+}
+
+.por-title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.por-txt {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.progress {
+    border-radius: 10px;
+    background-color: #f0f4f8;
+    height: 8px !important;
+}
+
+.progress-bar {
+    border-radius: 10px;
+}
+
+/* Graphiques */
+.traffic-chart {
+    padding: 15px;
+    height: 300px;
+    width: 100%;
+}
+
+.card-title {
+    font-size: 20px;
+    color: #005f99;
+    font-weight: 600;
+    padding: 15px 0;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .stat-text {
+        font-size: 22px;
+    }
+    
+    .stat-heading {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 992px) {
+    .stat-widget-five {
+        padding: 12px;
+    }
+    
+    .stat-icon {
+        width: 50px;
+        height: 50px;
+        min-width: 50px;
+        font-size: 20px;
+    }
+    
+    .box-title {
+        font-size: 22px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .stat-widget-five {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    .stat-icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .stat-text {
+        font-size: 20px;
+    }
+    
+    .stat-heading {
+        font-size: 14px;
+    }
+    
+    .traffic-chart {
+        height: 250px;
+    }
+    
+    .card-title {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 576px) {
+    .stat-widget-five {
+        padding: 15px;
+    }
+    
+    .stat-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 18px;
+    }
+    
+    .stat-text {
+        font-size: 18px;
+    }
+    
+    .box-title {
+        font-size: 20px;
+        padding: 12px;
+    }
+    
+    .progress-box {
+        margin-bottom: 20px;
+    }
+    
+    .por-title {
+        font-size: 15px;
+    }
+    
+    .por-txt {
+        font-size: 13px;
+    }
+}
+
+/* Couleurs spécifiques pour les icônes */
+.flat-color-1 i { background-color: #00c896 !important; }
+.flat-color-2 i { background-color: #a162e8 !important; }
+.flat-color-3 i { background-color: #45c3f1 !important; }
+.flat-color-4 i { background-color: #fac86a !important; }
+
+/* Animation */
+.animated.fadeIn {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Personnalisation des barres de progression */
+.bg-flat-color-1 { background-color: #f0e544 !important; } /* En cours */
+.bg-flat-color-2 { background-color: #ed971d !important; } /* En livraison */
+.bg-flat-color-3 { background-color: #05bb6f !important; } /* Livré */
+
+/* Style pour les graphiques Google */
+.google-chart {
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+    width: 100%;
+}
+
+/* Sidebar */
+.left-panel.collapsed {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.left-panel {
+    transition: transform 0.3s ease;
+}
+
+/* Optimisation pour les très petits écrans */
+@media (max-width: 400px) {
+    .stat-text {
+        font-size: 16px;
+    }
+    
+    .stat-heading {
+        font-size: 13px;
+    }
+    
+    .box-title {
+        font-size: 18px;
+    }
+    
+    .card-title {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,192 @@
+/* Style général */
+body {
+     font-family: 'Rubik', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+
+
+/* Conteneur principal */
+.profile-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    margin-top: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    height: 100%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar h4 {
+    color: #33b8ff;
+    font-weight: 600;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+
+
+
+
+.nav-link i {
+    width: 20px;
+    text-align: center;
+    margin-right: 10px;
+}
+
+/* Cartes */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: #33b8ff;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.card-title i {
+    margin-right: 10px;
+}
+
+/* Statistiques */
+.stat-card {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    background-color: #e6f7ff;
+    transform: translateY(-3px);
+}
+
+.stat-icon {
+    font-size: 30px;
+    color: #33b8ff;
+    margin-bottom: 15px;
+}
+
+.stat-card h4 {
+    font-weight: 700;
+    color: #333;
+}
+
+/* Tableau */
+.table {
+    margin-top: 20px;
+}
+
+.table th {
+    background-color: #33b8ff;
+    color: white;
+}
+
+
+/* Modal */
+.modal-header {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.modal-title {
+    color: #33b8ff;
+    font-weight: 600;
+}
+
+.modal-content {
+    border-radius: 10px;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        margin-bottom: 30px;
+    }
+    
+    .stat-card {
+        margin-bottom: 15px;
+    }
+    
+    .footer-nav {
+        justify-content: center !important;
+        margin-bottom: 20px;
+    }
+    
+    .footer-bottom {
+        text-align: center !important;
+    }
+    
+    .copyright, .social-icons {
+        text-align: center !important;
+        margin-bottom: 15px;
+    }
+}
+
+/* Animation pour les sections */
+#infosSection, #parametresSection, #statsSection {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+#infosSection.active, #parametresSection.active, #statsSection.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Badges */
+.badge {
+    padding: 5px 10px;
+    font-weight: 500;
+    border-radius: 4px;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 5px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #33b8ff;
+    box-shadow: 0 0 0 0.25rem rgba(51, 184, 255, 0.25);
+}
+
+/* Bouton de déconnexion */
+.btn-outline-danger {
+    border-width: 2px;
+    font-weight: 500;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+}

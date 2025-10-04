@@ -1,0 +1,208 @@
+/* ------------------- Base ------------------- */
+
+/* Police et fond général */
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Titre principal */
+h4.box-title {
+    font-size: 24px;
+    color: #005f99;
+    font-weight: 600;
+}
+
+/* ------------------- Carte / Box ------------------- */
+
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* ------------------- Boutons ------------------- */
+
+/* Bouton "Ajouter Produit" */
+.btn-outline-success {
+    background-color: #00c896;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+.btn-outline-success:hover {
+    background-color: #00a97f;
+    color: white;
+}
+
+/* Bouton "Filtrer" */
+form button[type="submit"] {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    transition: 0.3s;
+}
+form button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Bouton fichier personnalisé */
+#customBtn {
+    background-color: #007bff;
+    color: white;
+    border-radius: 10px;
+    padding: 8px 16px;
+    border: none;
+}
+#customBtn:hover {
+    background-color: #0056b3;
+}
+#fileName {
+    background-color: #f0f0f0;
+    padding-left: 10px;
+    border-radius: 10px;
+}
+
+/* ------------------- Formulaires ------------------- */
+
+/* Champ de recherche */
+form input[type="search"] {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding-left: 12px;
+}
+
+/* Focus sur les champs */
+input:focus,
+textarea:focus {
+    border-color: #00aaff;
+    outline: none;
+    box-shadow: 0 0 4px rgba(0, 170, 255, 0.5);
+}
+
+/* Modals */
+.modal-content {
+    border-radius: 20px;
+    padding: 20px;
+}
+.modal-title {
+    font-size: 20px;
+    color: #00aaff;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Formulaire dans modal */
+.modal-body input,
+.modal-body textarea {
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 100%;
+}
+
+/* Bouton de confirmation dans modal */
+.modal-footer .btn-success {
+    background-color: #00c896;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.modal-footer .btn-success:hover {
+    background-color: #00a97f;
+}
+
+
+
+
+/* ------------------- Table ------------------- */
+
+.table {
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+.table th {
+    background-color: #00aaff;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px 8px 0 0;
+}
+.table td {
+    background-color: #ffffff;
+    border: none;
+    border-bottom: 1px solid #eee;
+    padding: 14px;
+    vertical-align: middle;
+}
+.table tr:hover td {
+    background-color: #f0f8ff;
+    transition: background 0.2s;
+}
+
+/* ------------------- Icônes ------------------- */
+
+.fa-pencil,
+.fa-trash {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.fa-pencil:hover,
+.fa-trash:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
+
+/* ------------------- Modals ------------------- */
+
+.modal-content {
+    border-radius: 20px;
+    padding: 20px;
+}
+.modal-title {
+    font-size: 20px;
+    color: #00aaff;
+}
+
+/* ------------------- Badges / Étiquettes ------------------- */
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+.badge-success {
+    background-color: #00c896;
+    color: white;
+}
+.badge-warning {
+    background-color: #ffc107;
+    color: white;
+}
+.badge-info {
+    background-color: #00aaff;
+    color: white;
+}
+
+/* ------------------- Scrollbar ------------------- */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: #00aaff;
+    border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}

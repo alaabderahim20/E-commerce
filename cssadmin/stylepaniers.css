@@ -1,0 +1,118 @@
+/* Police par défaut */
+body {
+    font-family: 'Rubik', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Titre principal */
+h4.box-title {
+    font-size: 24px;
+    color: #005f99;
+    font-weight: 600;
+}
+
+/* Carte principale */
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+
+
+/* Boutons */
+button.btn {
+    border-radius: 8px;
+    padding: 6px 15px;
+    transition: background-color 0.3s;
+}
+button.btn:hover {
+    background-color: #0077cc;
+    color: white;
+}
+
+
+/* Bouton "Filtrer" */
+form button[type="submit"] {
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+form button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Champ de recherche */
+form input[type="search"],
+select.form-control {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding-left: 12px;
+}
+
+/* Table */
+.table {
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+.table th {
+    background-color: #00aaff;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px;
+   
+}
+.table td {
+    border: none;
+   
+    padding: 14px;
+    vertical-align: middle;
+}
+.table tr:hover td {
+    background-color: #f0f8ff;
+    transition: background 0.2s;
+}
+
+/* Icônes */
+.fa-2x {
+    transition: transform 0.3s ease;
+}
+.fa-2x:hover {
+    transform: scale(1.1);
+   
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 20px;
+    padding: 20px;
+}
+.modal-header {
+    background-color: #f0f8ff;
+    border-bottom: none;
+}
+.modal-title {
+    font-size: 20px;
+    color: #00aaff;
+}
+
+
+
+/* Upload fichier */
+#customBtn {
+    background-color: #007bff;
+    color: white;
+    border-radius: 10px;
+}
+#customBtn:hover {
+    background-color: #0056b3;
+}
+#fileName {
+    background-color: #f0f0f0;
+    padding-left: 10px;
+    border-radius: 10px;
+}
